@@ -78,4 +78,51 @@ test.describe("demo", () => {
     await expect(page.locator("[data-testid=chart-growth] .recharts-scatter-symbol")).toHaveCount(portfolio.length);
     expect(errors).toEqual([]);
   });
+
+  test("step 5: drill into the worst planted miss and toggle the trend chart", async ({ page }) => {
+    const errors = trackErrors(page);
+    await page.goto("/");
+    // Default sort puts the worst attainment first; it must be a planted miss.
+    const first = page.locator("[data-testid=portfolio-table] tbody tr").first();
+    const id = (await first.getAttribute("data-company-id"))!;
+    expect(answerKey.plantedMisses).toContain(id);
+    await first.locator("td").nth(2).click();
+    await expect(page).toHaveURL(`/company/${id}`);
+    const company = portfolio.find((c) => c.id === id)!;
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(company.name);
+    await expect(page.locator("[data-status]").first()).toHaveAttribute("data-status", "behind");
+
+    const chart = page.getByTestId("trend-chart");
+    await expect(chart).toHaveAttribute("data-metric", "ebitda");
+    await expect(chart.locator(".recharts-line")).toHaveCount(2);
+    await page.getByRole("button", { name: "Revenue" }).click();
+    await expect(chart).toHaveAttribute("data-metric", "revenue");
+    await expect(page.getByTestId("variance-summary").locator("tbody tr")).toHaveCount(4);
+
+    await page.getByRole("link", { name: "← Portfolio" }).click();
+    await expect(page).toHaveURL("/");
+    expect(errors).toEqual([]);
+  });
+
+  test("step 5b: keyboard Enter on a row opens the company", async ({ page }) => {
+    await page.goto("/");
+    const row = page.locator("[data-testid=portfolio-table] tbody tr").nth(3);
+    const id = await row.getAttribute("data-company-id");
+    await row.focus();
+    await page.keyboard.press("Enter");
+    await expect(page).toHaveURL(`/company/${id}`);
+  });
+
+  test("step 5c: every company page renders and unknown ids 404", async ({ page }) => {
+    for (const c of portfolio) {
+      const res = await page.goto(`/company/${c.id}`);
+      expect(res?.status(), c.id).toBe(200);
+      await expect(page.getByRole("heading", { level: 1 })).toHaveText(c.name);
+    }
+    // With Cache Components the static shell streams first, so `next start` may send 200 before
+    // notFound() runs (`next dev` sends 404). Assert the not-found UI and noindex instead.
+    await page.goto("/company/does-not-exist");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Company not found");
+    await expect(page.locator('meta[name="robots"][content*="noindex"]')).toHaveCount(1);
+  });
 });

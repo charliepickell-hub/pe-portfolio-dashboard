@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 import { formatAttainment, formatCurrencyM, formatMoic, formatSignedPct } from "@/lib/format";
 import { sortRows, toRow, type SortDir, type SortKey } from "@/lib/table";
@@ -38,6 +40,7 @@ function attainmentClass(pct: number | null): string {
 }
 
 export function PortfolioTable({ companies }: { companies: PortfolioCompany[] }) {
+  const router = useRouter();
   const [sort, setSort] = useState<{ key: SortKey; dir: SortDir }>({ key: "ebitdaAttainment", dir: "asc" });
   const rows = useMemo(() => sortRows(companies.map(toRow), sort.key, sort.dir), [companies, sort]);
 
@@ -82,8 +85,21 @@ export function PortfolioTable({ companies }: { companies: PortfolioCompany[] })
           </thead>
           <tbody className="divide-y divide-slate-100">
             {rows.map((r) => (
-              <tr key={r.id} data-company-id={r.id} className="hover:bg-slate-50">
-                <td className="whitespace-nowrap px-3 py-2.5 font-medium text-slate-900">{r.name}</td>
+              <tr
+                key={r.id}
+                data-company-id={r.id}
+                tabIndex={0}
+                onClick={() => router.push(`/company/${r.id}`)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" && e.target === e.currentTarget) router.push(`/company/${r.id}`);
+                }}
+                className="cursor-pointer outline-none hover:bg-slate-50 focus-visible:bg-blue-50"
+              >
+                <td className="whitespace-nowrap px-3 py-2.5 font-medium text-slate-900">
+                  <Link href={`/company/${r.id}`} className="hover:text-blue-700" onClick={(e) => e.stopPropagation()}>
+                    {r.name}
+                  </Link>
+                </td>
                 <td className="whitespace-nowrap px-3 py-2.5 text-slate-600">{r.sector}</td>
                 <td className="whitespace-nowrap px-3 py-2.5 text-right">{formatCurrencyM(r.invested)}</td>
                 <td className="whitespace-nowrap px-3 py-2.5 text-right">{formatCurrencyM(r.currentValue)}</td>
