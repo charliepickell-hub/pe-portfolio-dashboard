@@ -63,7 +63,7 @@ export function PortfolioTable({ companies }: { companies: PortfolioCompany[] })
                     key={col.key}
                     scope="col"
                     aria-sort={active ? (sort.dir === "asc" ? "ascending" : "descending") : "none"}
-                    className={`whitespace-nowrap px-4 py-3 font-medium ${col.align === "right" ? "text-right" : "text-left"}`}
+                    className={`whitespace-nowrap px-3 py-2.5 font-medium ${col.align === "right" ? "text-right" : "text-left"}`}
                   >
                     <button
                       type="button"
@@ -83,22 +83,22 @@ export function PortfolioTable({ companies }: { companies: PortfolioCompany[] })
           <tbody className="divide-y divide-slate-100">
             {rows.map((r) => (
               <tr key={r.id} data-company-id={r.id} className="hover:bg-slate-50">
-                <td className="whitespace-nowrap px-4 py-3 font-medium text-slate-900">{r.name}</td>
-                <td className="whitespace-nowrap px-4 py-3 text-slate-600">{r.sector}</td>
-                <td className="whitespace-nowrap px-4 py-3 text-right">{formatCurrencyM(r.invested)}</td>
-                <td className="whitespace-nowrap px-4 py-3 text-right">{formatCurrencyM(r.currentValue)}</td>
-                <td className="whitespace-nowrap px-4 py-3 text-right font-medium">{formatMoic(r.moic)}</td>
-                <td className="whitespace-nowrap px-4 py-3 text-right">
+                <td className="whitespace-nowrap px-3 py-2.5 font-medium text-slate-900">{r.name}</td>
+                <td className="whitespace-nowrap px-3 py-2.5 text-slate-600">{r.sector}</td>
+                <td className="whitespace-nowrap px-3 py-2.5 text-right">{formatCurrencyM(r.invested)}</td>
+                <td className="whitespace-nowrap px-3 py-2.5 text-right">{formatCurrencyM(r.currentValue)}</td>
+                <td className="whitespace-nowrap px-3 py-2.5 text-right font-medium">{formatMoic(r.moic)}</td>
+                <td className="whitespace-nowrap px-3 py-2.5 text-right">
                   {formatCurrencyM(r.revenueLTM)}
                   <span className="block text-xs text-slate-400">plan {formatCurrencyM(r.revenuePlanLTM)}</span>
                 </td>
-                <td className={`whitespace-nowrap px-4 py-3 text-right font-medium ${varianceClass(r.revenueVariance)}`}>
+                <td className={`whitespace-nowrap px-3 py-2.5 text-right font-medium ${varianceClass(r.revenueVariance)}`}>
                   {formatSignedPct(r.revenueVariance)}
                 </td>
-                <td className={`whitespace-nowrap px-4 py-3 text-right font-medium ${attainmentClass(r.ebitdaAttainment)}`}>
+                <td className={`whitespace-nowrap px-3 py-2.5 text-right font-medium ${attainmentClass(r.ebitdaAttainment)}`}>
                   {formatAttainment(r.ebitdaAttainment)}
                 </td>
-                <td className="whitespace-nowrap px-4 py-3">
+                <td className="whitespace-nowrap px-3 py-2.5">
                   <StatusBadge status={r.status} />
                 </td>
               </tr>

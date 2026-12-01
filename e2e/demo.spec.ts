@@ -68,4 +68,14 @@ test.describe("demo", () => {
     expect(parseNum(await kpi("kpi-invested").innerText())).toBeCloseTo(totalInvested >= 1000 ? totalInvested / 1000 : totalInvested, 1);
     expect(parseNum(await kpi("kpi-moic").innerText())).toBeCloseTo(totalValue / totalInvested, 2);
   });
+
+  test("step 4: charts render one shape per sector / company", async ({ page }) => {
+    const errors = trackErrors(page);
+    await page.goto("/");
+    const sectors = new Set(portfolio.map((c) => c.sector)).size;
+    await expect(page.locator("[data-testid=chart-sector] .recharts-pie-sector")).toHaveCount(sectors);
+    await expect(page.locator("[data-testid=chart-attainment] .recharts-bar-rectangle")).toHaveCount(portfolio.length);
+    await expect(page.locator("[data-testid=chart-growth] .recharts-scatter-symbol")).toHaveCount(portfolio.length);
+    expect(errors).toEqual([]);
+  });
 });

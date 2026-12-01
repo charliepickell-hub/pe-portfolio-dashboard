@@ -13,7 +13,7 @@ export default function Home() {
           <FundSummary companies={portfolio} />
         </section>
         <section aria-label="Charts" data-slot="charts">
-          <ChartsRow />
+          <ChartsRow companies={portfolio} />
         </section>
         <section aria-label="Portfolio" data-slot="portfolio-table">
           <PortfolioTable companies={portfolio} />
