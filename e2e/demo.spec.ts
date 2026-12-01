@@ -180,6 +180,11 @@ test.describe("demo", () => {
 
     await page.emulateMedia({ media: "print" });
     await expect(page.getByRole("button", { name: "Download CSV" })).toBeHidden();
+    // Letter portrait printable width (~7.5in at 96dpi): the table must fit without clipping.
+    await page.setViewportSize({ width: 720, height: 1000 });
+    const table = page.locator("[data-testid=portfolio-table]:visible");
+    const fits = await table.evaluate((t) => t.scrollWidth <= (t.parentElement?.clientWidth ?? 0) + 1);
+    expect(fits).toBe(true);
     const pdf = await page.pdf({ format: "Letter", printBackground: true, path: test.info().outputPath("report.pdf") });
     expect(pdf.subarray(0, 5).toString()).toBe("%PDF-");
     expect(errors).toEqual([]);

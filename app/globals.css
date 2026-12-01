@@ -10,3 +10,17 @@ body {
   font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
   font-variant-numeric: tabular-nums;
 }
+
+@media print {
+  [data-testid="portfolio-table"] {
+    font-size: 9px;
+  }
+  [data-testid="portfolio-table"] th,
+  [data-testid="portfolio-table"] td {
+    padding: 4px 5px;
+    white-space: normal;
+  }
+  [data-testid="portfolio-table"] tr {
+    break-inside: avoid;
+  }
+}
