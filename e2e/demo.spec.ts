@@ -163,4 +163,37 @@ test.describe("demo", () => {
     await expect(page.getByTestId("movers-negative").locator("[data-mover-id]").first()).toBeVisible();
     expect(errors).toEqual([]);
   });
+
+  test("step 7: export a filtered report (PDF + CSV) listing the planted misses", async ({ page }) => {
+    const errors = trackErrors(page);
+    await page.goto("/");
+    await page.getByRole("group", { name: "Status filter" }).getByRole("button", { name: "Behind" }).click();
+    await expect(page).toHaveURL(/status=behind/);
+    await page.getByRole("link", { name: "Generate report" }).click();
+    await expect(page).toHaveURL(/\/report\?status=behind/);
+
+    const behind = portfolio.filter((c) => companyStatus(c) === "behind");
+    await expect(page.getByTestId("report-scope")).toContainText(`${behind.length} of ${portfolio.length} companies`);
+    await expect(page.locator("[data-testid=report-concerns] li")).toHaveCount(answerKey.statusCounts.behind);
+    for (const id of answerKey.plantedMisses) {
+      await expect(page.locator(`[data-testid=report-concerns] li[data-company-id="${id}"]`)).toBeVisible();
+    }
+    await expect(page.locator("[data-testid=portfolio-table] tbody tr:visible")).toHaveCount(behind.length);
+
+    const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Download CSV" }).click()]);
+    const csv = await (await download.createReadStream()).toArray();
+    const lines = Buffer.concat(csv).toString("utf8").trimEnd().split("\n");
+    expect(lines).toHaveLength(behind.length + 1);
+
+    await page.emulateMedia({ media: "print" });
+    await expect(page.getByRole("button", { name: "Download CSV" })).toBeHidden();
+    // Letter portrait printable width (~7.5in at 96dpi): the table must fit without clipping.
+    await page.setViewportSize({ width: 720, height: 1000 });
+    const table = page.locator("[data-testid=portfolio-table]:visible");
+    const fits = await table.evaluate((t) => t.scrollWidth <= (t.parentElement?.clientWidth ?? 0) + 1);
+    expect(fits).toBe(true);
+    const pdf = await page.pdf({ format: "Letter", printBackground: true, path: test.info().outputPath("report.pdf") });
+    expect(pdf.subarray(0, 5).toString()).toBe("%PDF-");
+    expect(errors).toEqual([]);
+  });
 });
