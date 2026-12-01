@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test, type Page } from "@playwright/test";
 import answerKey from "../data/answer-key.json";
 import portfolio from "../data/portfolio.json";
 
@@ -6,19 +6,55 @@ import portfolio from "../data/portfolio.json";
  * Cumulative demo script. Each ticket adds its step; main must always pass.
  * Assertions use data/answer-key.json (planted misses/beats) as the known answers.
  */
+function trackErrors(page: Page): string[] {
+  const errors: string[] = [];
+  page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
+  page.on("pageerror", (e) => errors.push(e.message));
+  return errors;
+}
+
+const parseNum = (s: string) => Number(s.replace(/[^0-9.\-−]/g, "").replace("−", "-"));
+
 test.describe("demo", () => {
   test("step 1: dashboard loads with no console errors", async ({ page }) => {
-    const errors: string[] = [];
-    page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
-    page.on("pageerror", (e) => errors.push(e.message));
-
+    const errors = trackErrors(page);
     await page.goto("/");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Portfolio performance vs. plan");
     await expect(page.getByTestId("portfolio-meta")).toContainText(`${portfolio.length} companies`);
     for (const slot of ["fund-summary", "charts", "portfolio-table"]) {
       await expect(page.locator(`[data-slot="${slot}"]`)).toBeVisible();
     }
-    expect(answerKey.statusCounts).toBeDefined();
+    expect(errors).toEqual([]);
+  });
+
+  test("step 2: table lists every company and flags planted misses as behind", async ({ page }) => {
+    const errors = trackErrors(page);
+    await page.goto("/");
+    const rows = page.locator("[data-testid=portfolio-table] tbody tr");
+    await expect(rows).toHaveCount(portfolio.length);
+
+    for (const id of answerKey.plantedMisses) {
+      await expect(page.locator(`tr[data-company-id="${id}"] [data-status]`)).toHaveAttribute("data-status", "behind");
+    }
+    for (const id of answerKey.plantedBeats) {
+      await expect(page.locator(`tr[data-company-id="${id}"] [data-status]`)).toHaveAttribute("data-status", "ahead");
+    }
+
+    // Default sort is worst EBITDA attainment first, so the first rows are concerns.
+    await expect(rows.first().locator("[data-status]")).toHaveAttribute("data-status", "behind");
+
+    // MOIC sorts numerically in both directions.
+    const moicHeader = page.getByRole("button", { name: /^MOIC/ });
+    const moicCol = 4;
+    const moics = async () =>
+      (await rows.locator(`td:nth-child(${moicCol + 1})`).allTextContents()).map(parseNum);
+    await moicHeader.click();
+    const desc = await moics();
+    expect(desc).toEqual([...desc].sort((a, b) => b - a));
+    await moicHeader.click();
+    const asc = await moics();
+    expect(asc).toEqual([...asc].sort((a, b) => a - b));
+    await expect(page.locator("th", { has: moicHeader })).toHaveAttribute("aria-sort", "ascending");
     expect(errors).toEqual([]);
   });
 });

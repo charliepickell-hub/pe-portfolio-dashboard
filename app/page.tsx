@@ -2,6 +2,7 @@ import { ChartsRow } from "@/components/ChartsRow";
 import { DashboardHeader } from "@/components/DashboardHeader";
 import { FundSummary } from "@/components/FundSummary";
 import { PortfolioTable } from "@/components/PortfolioTable";
+import { portfolio } from "@/lib/data";
 
 export default function Home() {
   return (
@@ -15,7 +16,7 @@ export default function Home() {
           <ChartsRow />
         </section>
         <section aria-label="Portfolio" data-slot="portfolio-table">
-          <PortfolioTable />
+          <PortfolioTable companies={portfolio} />
         </section>
       </main>
     </>
