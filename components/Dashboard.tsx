@@ -1,7 +1,7 @@
 "use client";
 
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useMemo } from "react";
+import { usePathname, useSearchParams } from "next/navigation";
+import { useMemo, useState } from "react";
 import { applyFilters, EMPTY_FILTERS, filtersToQuery, parseFilters, type Filters } from "@/lib/filters";
 import type { PortfolioCompany } from "@/lib/types";
 import { ChartsRow } from "./ChartsRow";
@@ -45,12 +45,13 @@ export function DashboardView({
 /** Reads filters from the URL so a filtered view can be shared. */
 export function Dashboard({ companies }: { companies: PortfolioCompany[] }) {
   const searchParams = useSearchParams();
-  const router = useRouter();
   const pathname = usePathname();
-  const filters = useMemo(() => parseFilters(searchParams), [searchParams]);
+  // Local state is the source of truth so fast typing never races the URL write.
+  const [filters, setFilters] = useState<Filters>(() => parseFilters(searchParams));
   const onChange = (f: Filters) => {
+    setFilters(f);
     const q = filtersToQuery(f);
-    router.replace(q ? `${pathname}?${q}` : pathname, { scroll: false });
+    window.history.replaceState(null, "", q ? `${pathname}?${q}` : pathname);
   };
   return <DashboardView companies={companies} filters={filters} onChange={onChange} />;
 }
