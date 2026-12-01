@@ -30,7 +30,7 @@ export function FundSummary({ companies }: { companies: PortfolioCompany[] }) {
   const revVsPlan = s.revenueAttainment === null ? null : s.revenueAttainment / 100 - 1;
 
   return (
-    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-6">
       <Card testId="kpi-invested" label="Total invested" value={formatCurrencyM(s.totalInvested)} detail={`across ${s.companyCount} companies`} />
       <Card
         testId="kpi-value"
@@ -49,9 +49,9 @@ export function FundSummary({ companies }: { companies: PortfolioCompany[] }) {
           </span>
         }
       />
-      <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm" data-testid="kpi-status">
+      <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm sm:col-span-2" data-testid="kpi-status">
         <p className="text-xs font-medium uppercase tracking-wide text-slate-500">Status vs plan</p>
-        <p className="mt-2 text-sm text-slate-700" data-testid="status-counts">
+        <p className="mt-2 text-lg font-semibold tracking-tight text-slate-900" data-testid="status-counts">
           {s.statusCounts["on-track"]} on track / {s.statusCounts.behind} behind / {s.statusCounts.ahead} ahead
         </p>
         <div className="mt-3 flex h-2 overflow-hidden rounded-full bg-slate-100" aria-hidden>
