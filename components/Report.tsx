@@ -39,7 +39,7 @@ function ItemList({ title, items, empty, testId }: { title: string; items: Repor
               <span className="text-xs text-slate-500">{i.sector}</span>
               <span className="ml-auto text-xs text-slate-600">
                 EBITDA LTM <b className="text-slate-900">{formatAttainment(i.ebitdaAttainment)}</b> of plan · revenue{" "}
-                {formatSignedPct(i.revenueVariance)} · {latestQuarter} EBITDA {formatSignedPct(i.latestEbitdaVariance)} · below plan in{" "}
+                {formatSignedPct(i.revenueVariance)} · {latestQuarter} EBITDA {formatSignedPct(i.latestEbitdaVariance)} · behind plan (· below plan in{" "}gt;5% below) in{" "}
                 {i.quartersBehind} quarters
               </span>
             </li>

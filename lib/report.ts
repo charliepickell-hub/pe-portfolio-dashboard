@@ -1,4 +1,4 @@
-import { attainmentPct, companyStatus, varianceToPlan } from "./metrics";
+import { attainmentPct, companyStatus, status, varianceToPlan } from "./metrics";
 import { toRow } from "./table";
 import type { PortfolioCompany, Status } from "./types";
 
@@ -23,7 +23,7 @@ function toItem(c: PortfolioCompany): ReportItem {
     ebitdaAttainment: attainmentPct(c.ebitdaLTM, c.ebitdaPlanLTM),
     revenueVariance: varianceToPlan(c.revenueLTM, c.revenuePlanLTM),
     latestEbitdaVariance: last ? varianceToPlan(last.ebitdaActual, last.ebitdaPlan) : null,
-    quartersBehind: c.quarterlyFinancials.filter((q) => q.ebitdaActual < q.ebitdaPlan).length,
+    quartersBehind: c.quarterlyFinancials.filter((q) => status(q.ebitdaActual, q.ebitdaPlan) === "behind").length,
   };
 }
 
