@@ -57,4 +57,15 @@ test.describe("demo", () => {
     await expect(page.locator("th", { has: moicHeader })).toHaveAttribute("aria-sort", "ascending");
     expect(errors).toEqual([]);
   });
+
+  test("step 3: fund summary reconciles with the table and the answer key", async ({ page }) => {
+    await page.goto("/");
+    const c = answerKey.statusCounts;
+    await expect(page.getByTestId("status-counts")).toHaveText(`${c["on-track"]} on track / ${c.behind} behind / ${c.ahead} ahead`);
+    const totalInvested = portfolio.reduce((s, x) => s + x.investedCapital, 0);
+    const totalValue = portfolio.reduce((s, x) => s + x.currentValuation, 0);
+    const kpi = (id: string) => page.getByTestId(id).locator("[data-kpi-value]");
+    expect(parseNum(await kpi("kpi-invested").innerText())).toBeCloseTo(totalInvested >= 1000 ? totalInvested / 1000 : totalInvested, 1);
+    expect(parseNum(await kpi("kpi-moic").innerText())).toBeCloseTo(totalValue / totalInvested, 2);
+  });
 });
