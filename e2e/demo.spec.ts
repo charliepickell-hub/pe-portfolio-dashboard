@@ -152,6 +152,13 @@ test.describe("demo", () => {
     await page.getByRole("searchbox", { name: "Search companies" }).fill(miss.name.toLowerCase());
     await expect(rows).toHaveCount(1);
 
+    // Real keystrokes at typing speed must not drop characters.
+    const search = page.getByRole("searchbox", { name: "Search companies" });
+    await search.fill("");
+    await search.pressSequentially(miss.name.toUpperCase(), { delay: 40 });
+    await expect(search).toHaveValue(miss.name.toUpperCase());
+    await expect(rows).toHaveCount(1);
+
     await page.goto("/");
     await expect(page.getByTestId("movers-negative").locator("[data-mover-id]").first()).toBeVisible();
     expect(errors).toEqual([]);
