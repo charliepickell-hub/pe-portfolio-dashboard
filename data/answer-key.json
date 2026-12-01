@@ -1,6 +1,17 @@
 {
-  "seed": null,
-  "statusCounts": { "ahead": 0, "on-track": 1, "behind": 1 },
-  "plantedMisses": ["harbor-point-healthcare"],
-  "plantedBeats": []
+  "seed": 20261201,
+  "statusCounts": {
+    "ahead": 4,
+    "on-track": 15,
+    "behind": 6
+  },
+  "plantedMisses": [
+    "cobalt-ledger",
+    "crestmark-specialty-lending",
+    "summit-ridge-dental-partners"
+  ],
+  "plantedBeats": [
+    "beacon-facility-services",
+    "tandem-payroll-solutions"
+  ]
 }

@@ -5,17 +5,15 @@ import { companyStatus } from "@/lib/metrics";
 import { validatePortfolio } from "@/lib/validate";
 import type { PortfolioCompany, Status } from "@/lib/types";
 
-const round1 = (n: number) => Math.round(n * 10) / 10;
-
 function checkLtm(companies: PortfolioCompany[]) {
   for (const c of companies) {
     const last4 = c.quarterlyFinancials.slice(-4);
     const sum = (k: "revenueActual" | "revenuePlan" | "ebitdaActual" | "ebitdaPlan") =>
-      round1(last4.reduce((s, q) => s + q[k], 0));
-    expect(c.revenueLTM, `${c.id} revenueLTM`).toBeCloseTo(sum("revenueActual"), 1);
-    expect(c.revenuePlanLTM, `${c.id} revenuePlanLTM`).toBeCloseTo(sum("revenuePlan"), 1);
-    expect(c.ebitdaLTM, `${c.id} ebitdaLTM`).toBeCloseTo(sum("ebitdaActual"), 1);
-    expect(c.ebitdaPlanLTM, `${c.id} ebitdaPlanLTM`).toBeCloseTo(sum("ebitdaPlan"), 1);
+      last4.reduce((s, q) => s + q[k], 0);
+    expect(Math.abs(c.revenueLTM - sum("revenueActual")), `${c.id} revenueLTM`).toBeLessThan(0.011);
+    expect(Math.abs(c.revenuePlanLTM - sum("revenuePlan")), `${c.id} revenuePlanLTM`).toBeLessThan(0.011);
+    expect(Math.abs(c.ebitdaLTM - sum("ebitdaActual")), `${c.id} ebitdaLTM`).toBeLessThan(0.011);
+    expect(Math.abs(c.ebitdaPlanLTM - sum("ebitdaPlan")), `${c.id} ebitdaPlanLTM`).toBeLessThan(0.011);
   }
 }
 
