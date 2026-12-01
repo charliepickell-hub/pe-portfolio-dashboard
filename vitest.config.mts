@@ -7,7 +7,7 @@ export default defineConfig({
     include: ["tests/**/*.test.ts", "tests/**/*.test.tsx"],
     coverage: {
       provider: "v8",
-      include: ["lib/**/*.ts"],
+      include: ["lib/**/*.ts", "scripts/**/*.ts"],
       thresholds: { "lib/metrics.ts": { branches: 100, functions: 100, lines: 100, statements: 100 } },
     },
   },

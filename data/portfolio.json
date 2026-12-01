@@ -1,154 +1,1902 @@
 [
   {
-    "id": "northwind-logistics-software",
-    "name": "Northwind Logistics Software",
-    "sector": "Software",
-    "investmentDate": "2021-03-15",
-    "investedCapital": 45,
-    "currentValuation": 92.5,
-    "valuationPlan": 90,
-    "ownershipPct": 0.62,
-    "exitPlan": {
-      "targetDate": "2027-06-30",
-      "targetMOIC": 2.5
-    },
-    "revenueLTM": 85.4,
-    "ebitdaLTM": 21.6,
-    "revenuePlanLTM": 85.3,
-    "ebitdaPlanLTM": 21.6,
+    "id": "anchor-point-claims",
+    "name": "Anchor Point Claims",
+    "sector": "Financial Services",
+    "investmentDate": "2019-09-09",
+    "investedCapital": 62.2,
+    "currentValuation": 147.2,
+    "valuationPlan": 155.5,
+    "ownershipPct": 0.35,
+    "revenueLTM": 95.81,
+    "ebitdaLTM": 22.28,
+    "revenuePlanLTM": 96.94,
+    "ebitdaPlanLTM": 22.95,
     "quarterlyFinancials": [
       {
         "quarter": "2024-Q4",
-        "revenueActual": 17.9,
-        "revenuePlan": 18,
-        "ebitdaActual": 4.2,
-        "ebitdaPlan": 4.3
+        "revenueActual": 21.04,
+        "revenuePlan": 20.86,
+        "ebitdaActual": 4.8,
+        "ebitdaPlan": 4.94
       },
       {
         "quarter": "2025-Q1",
-        "revenueActual": 18.8,
-        "revenuePlan": 18.6,
-        "ebitdaActual": 4.6,
-        "ebitdaPlan": 4.5
+        "revenueActual": 21.16,
+        "revenuePlan": 21.51,
+        "ebitdaActual": 4.95,
+        "ebitdaPlan": 5.09
       },
       {
         "quarter": "2025-Q2",
-        "revenueActual": 19,
-        "revenuePlan": 19.2,
-        "ebitdaActual": 4.6,
-        "ebitdaPlan": 4.7
+        "revenueActual": 21.97,
+        "revenuePlan": 21.9,
+        "ebitdaActual": 5.03,
+        "ebitdaPlan": 5.18
       },
       {
         "quarter": "2025-Q3",
-        "revenueActual": 20.1,
-        "revenuePlan": 19.8,
-        "ebitdaActual": 5,
-        "ebitdaPlan": 4.9
+        "revenueActual": 22.17,
+        "revenuePlan": 22.62,
+        "ebitdaActual": 5.37,
+        "ebitdaPlan": 5.36
       },
       {
         "quarter": "2025-Q4",
-        "revenueActual": 20.2,
-        "revenuePlan": 20.4,
-        "ebitdaActual": 5,
-        "ebitdaPlan": 5.1
+        "revenueActual": 23.17,
+        "revenuePlan": 23.19,
+        "ebitdaActual": 5.42,
+        "ebitdaPlan": 5.49
       },
       {
         "quarter": "2026-Q1",
-        "revenueActual": 21.3,
-        "revenuePlan": 21,
-        "ebitdaActual": 5.4,
-        "ebitdaPlan": 5.3
+        "revenueActual": 23.56,
+        "revenuePlan": 23.91,
+        "ebitdaActual": 5.45,
+        "ebitdaPlan": 5.66
       },
       {
         "quarter": "2026-Q2",
-        "revenueActual": 21.4,
-        "revenuePlan": 21.6,
-        "ebitdaActual": 5.4,
-        "ebitdaPlan": 5.5
+        "revenueActual": 23.98,
+        "revenuePlan": 24.46,
+        "ebitdaActual": 5.58,
+        "ebitdaPlan": 5.79
       },
       {
         "quarter": "2026-Q3",
-        "revenueActual": 22.5,
-        "revenuePlan": 22.3,
-        "ebitdaActual": 5.8,
-        "ebitdaPlan": 5.7
+        "revenueActual": 25.1,
+        "revenuePlan": 25.38,
+        "ebitdaActual": 5.83,
+        "ebitdaPlan": 6.01
       }
-    ]
+    ],
+    "exitPlan": {
+      "targetDate": "2025-03-05",
+      "targetMOIC": 2.5
+    }
+  },
+  {
+    "id": "atlas-precision-components",
+    "name": "Atlas Precision Components",
+    "sector": "Industrials",
+    "investmentDate": "2020-09-21",
+    "investedCapital": 53.2,
+    "currentValuation": 136.8,
+    "valuationPlan": 132.2,
+    "ownershipPct": 0.43,
+    "revenueLTM": 101.85,
+    "ebitdaLTM": 14.31,
+    "revenuePlanLTM": 102.01,
+    "ebitdaPlanLTM": 14.36,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 23.62,
+        "revenuePlan": 23.91,
+        "ebitdaActual": 3.19,
+        "ebitdaPlan": 3.19
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 24.62,
+        "revenuePlan": 24.45,
+        "ebitdaActual": 3.34,
+        "ebitdaPlan": 3.3
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 24.69,
+        "revenuePlan": 24.41,
+        "ebitdaActual": 3.31,
+        "ebitdaPlan": 3.32
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 24.72,
+        "revenuePlan": 24.64,
+        "ebitdaActual": 3.35,
+        "ebitdaPlan": 3.39
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 25.23,
+        "revenuePlan": 24.92,
+        "ebitdaActual": 3.49,
+        "ebitdaPlan": 3.46
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 25.25,
+        "revenuePlan": 25.57,
+        "ebitdaActual": 3.5,
+        "ebitdaPlan": 3.58
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 25.39,
+        "revenuePlan": 25.55,
+        "ebitdaActual": 3.64,
+        "ebitdaPlan": 3.61
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 25.98,
+        "revenuePlan": 25.97,
+        "ebitdaActual": 3.68,
+        "ebitdaPlan": 3.71
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2026-10-19",
+      "targetMOIC": 2.5
+    }
+  },
+  {
+    "id": "beacon-facility-services",
+    "name": "Beacon Facility Services",
+    "sector": "Business Services",
+    "investmentDate": "2022-01-09",
+    "investedCapital": 71.9,
+    "currentValuation": 204.8,
+    "valuationPlan": 141.7,
+    "ownershipPct": 0.77,
+    "revenueLTM": 54.68,
+    "ebitdaLTM": 13.13,
+    "revenuePlanLTM": 48.34,
+    "ebitdaPlanLTM": 10.35,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 10.47,
+        "revenuePlan": 10.4,
+        "ebitdaActual": 2.22,
+        "ebitdaPlan": 2.14
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 10.71,
+        "revenuePlan": 10.59,
+        "ebitdaActual": 2.28,
+        "ebitdaPlan": 2.2
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 11.23,
+        "revenuePlan": 10.92,
+        "ebitdaActual": 2.44,
+        "ebitdaPlan": 2.28
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 12.05,
+        "revenuePlan": 11.3,
+        "ebitdaActual": 2.68,
+        "ebitdaPlan": 2.38
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 12.75,
+        "revenuePlan": 11.65,
+        "ebitdaActual": 3.01,
+        "ebitdaPlan": 2.47
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 13.39,
+        "revenuePlan": 11.97,
+        "ebitdaActual": 3.15,
+        "ebitdaPlan": 2.55
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 13.92,
+        "revenuePlan": 12.17,
+        "ebitdaActual": 3.33,
+        "ebitdaPlan": 2.61
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 14.62,
+        "revenuePlan": 12.55,
+        "ebitdaActual": 3.64,
+        "ebitdaPlan": 2.72
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2027-09-30",
+      "targetMOIC": 2.2
+    }
+  },
+  {
+    "id": "brightline-analytics",
+    "name": "Brightline Analytics",
+    "sector": "Software",
+    "investmentDate": "2021-10-31",
+    "investedCapital": 48.9,
+    "currentValuation": 103.2,
+    "valuationPlan": 109,
+    "ownershipPct": 0.72,
+    "revenueLTM": 25.51,
+    "ebitdaLTM": 8.01,
+    "revenuePlanLTM": 25.71,
+    "ebitdaPlanLTM": 8.11,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 5.19,
+        "revenuePlan": 5.22,
+        "ebitdaActual": 1.61,
+        "ebitdaPlan": 1.61
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 5.46,
+        "revenuePlan": 5.39,
+        "ebitdaActual": 1.65,
+        "ebitdaPlan": 1.67
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 5.63,
+        "revenuePlan": 5.58,
+        "ebitdaActual": 1.7,
+        "ebitdaPlan": 1.74
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 5.7,
+        "revenuePlan": 5.81,
+        "ebitdaActual": 1.78,
+        "ebitdaPlan": 1.81
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 6.15,
+        "revenuePlan": 6.1,
+        "ebitdaActual": 1.92,
+        "ebitdaPlan": 1.91
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 6.21,
+        "revenuePlan": 6.33,
+        "ebitdaActual": 1.96,
+        "ebitdaPlan": 1.99
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 6.49,
+        "revenuePlan": 6.54,
+        "ebitdaActual": 2.04,
+        "ebitdaPlan": 2.07
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 6.66,
+        "revenuePlan": 6.74,
+        "ebitdaActual": 2.09,
+        "ebitdaPlan": 2.14
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2027-05-14",
+      "targetMOIC": 2.4
+    }
+  },
+  {
+    "id": "clearpath-compliance",
+    "name": "Clearpath Compliance",
+    "sector": "Business Services",
+    "investmentDate": "2023-06-24",
+    "investedCapital": 75.5,
+    "currentValuation": 144.3,
+    "valuationPlan": 143.6,
+    "ownershipPct": 0.84,
+    "revenueLTM": 54.22,
+    "ebitdaLTM": 10.65,
+    "revenuePlanLTM": 54.25,
+    "ebitdaPlanLTM": 10.62,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 11.51,
+        "revenuePlan": 11.58,
+        "ebitdaActual": 2.17,
+        "ebitdaPlan": 2.14
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 11.95,
+        "revenuePlan": 11.96,
+        "ebitdaActual": 2.25,
+        "ebitdaPlan": 2.24
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 12.3,
+        "revenuePlan": 12.34,
+        "ebitdaActual": 2.3,
+        "ebitdaPlan": 2.33
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 12.51,
+        "revenuePlan": 12.5,
+        "ebitdaActual": 2.38,
+        "ebitdaPlan": 2.39
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 12.98,
+        "revenuePlan": 13.05,
+        "ebitdaActual": 2.5,
+        "ebitdaPlan": 2.52
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 13.21,
+        "revenuePlan": 13.25,
+        "ebitdaActual": 2.61,
+        "ebitdaPlan": 2.58
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 13.91,
+        "revenuePlan": 13.78,
+        "ebitdaActual": 2.67,
+        "ebitdaPlan": 2.71
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 14.12,
+        "revenuePlan": 14.17,
+        "ebitdaActual": 2.87,
+        "ebitdaPlan": 2.81
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2028-01-14",
+      "targetMOIC": 2.3
+    }
+  },
+  {
+    "id": "clearwater-physical-therapy",
+    "name": "Clearwater Physical Therapy",
+    "sector": "Healthcare Services",
+    "investmentDate": "2019-05-27",
+    "investedCapital": 72,
+    "currentValuation": 212.9,
+    "valuationPlan": 208.8,
+    "ownershipPct": 0.61,
+    "revenueLTM": 183.85,
+    "ebitdaLTM": 23.42,
+    "revenuePlanLTM": 184.49,
+    "ebitdaPlanLTM": 23.79,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 38.67,
+        "revenuePlan": 38.99,
+        "ebitdaActual": 4.92,
+        "ebitdaPlan": 4.89
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 40.22,
+        "revenuePlan": 40.04,
+        "ebitdaActual": 4.98,
+        "ebitdaPlan": 5.05
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 41.41,
+        "revenuePlan": 41.4,
+        "ebitdaActual": 5.19,
+        "ebitdaPlan": 5.25
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 42.05,
+        "revenuePlan": 42.77,
+        "ebitdaActual": 5.54,
+        "ebitdaPlan": 5.45
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 44.1,
+        "revenuePlan": 43.94,
+        "ebitdaActual": 5.69,
+        "ebitdaPlan": 5.62
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 44.44,
+        "revenuePlan": 45.26,
+        "ebitdaActual": 5.64,
+        "ebitdaPlan": 5.82
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 47.25,
+        "revenuePlan": 47.27,
+        "ebitdaActual": 5.97,
+        "ebitdaPlan": 6.11
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 48.06,
+        "revenuePlan": 48.02,
+        "ebitdaActual": 6.12,
+        "ebitdaPlan": 6.24
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2024-06-25",
+      "targetMOIC": 2.9
+    }
+  },
+  {
+    "id": "cobalt-ledger",
+    "name": "Cobalt Ledger",
+    "sector": "Software",
+    "investmentDate": "2022-09-20",
+    "investedCapital": 74.5,
+    "currentValuation": 79,
+    "valuationPlan": 168.3,
+    "ownershipPct": 0.82,
+    "revenueLTM": 33.33,
+    "ebitdaLTM": 7.66,
+    "revenuePlanLTM": 38.37,
+    "ebitdaPlanLTM": 12.42,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 7.95,
+        "revenuePlan": 7.87,
+        "ebitdaActual": 2.5,
+        "ebitdaPlan": 2.46
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 8.05,
+        "revenuePlan": 8.19,
+        "ebitdaActual": 2.48,
+        "ebitdaPlan": 2.58
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 8.33,
+        "revenuePlan": 8.45,
+        "ebitdaActual": 2.54,
+        "ebitdaPlan": 2.68
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 8.24,
+        "revenuePlan": 8.68,
+        "ebitdaActual": 2.57,
+        "ebitdaPlan": 2.77
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 8.42,
+        "revenuePlan": 8.99,
+        "ebitdaActual": 2.03,
+        "ebitdaPlan": 2.88
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 8.43,
+        "revenuePlan": 9.33,
+        "ebitdaActual": 2.02,
+        "ebitdaPlan": 3.01
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 8.3,
+        "revenuePlan": 9.83,
+        "ebitdaActual": 1.89,
+        "ebitdaPlan": 3.19
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 8.18,
+        "revenuePlan": 10.22,
+        "ebitdaActual": 1.72,
+        "ebitdaPlan": 3.34
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2028-07-28",
+      "targetMOIC": 2.9
+    }
+  },
+  {
+    "id": "crestmark-specialty-lending",
+    "name": "Crestmark Specialty Lending",
+    "sector": "Financial Services",
+    "investmentDate": "2019-04-08",
+    "investedCapital": 21.7,
+    "currentValuation": 35.7,
+    "valuationPlan": 56.4,
+    "ownershipPct": 0.89,
+    "revenueLTM": 15.83,
+    "ebitdaLTM": 2.68,
+    "revenuePlanLTM": 17.71,
+    "ebitdaPlanLTM": 3.67,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 3.74,
+        "revenuePlan": 3.73,
+        "ebitdaActual": 0.76,
+        "ebitdaPlan": 0.75
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 3.71,
+        "revenuePlan": 3.79,
+        "ebitdaActual": 0.74,
+        "ebitdaPlan": 0.77
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 3.88,
+        "revenuePlan": 3.97,
+        "ebitdaActual": 0.8,
+        "ebitdaPlan": 0.81
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 3.89,
+        "revenuePlan": 4.08,
+        "ebitdaActual": 0.8,
+        "ebitdaPlan": 0.83
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 3.98,
+        "revenuePlan": 4.22,
+        "ebitdaActual": 0.69,
+        "ebitdaPlan": 0.87
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 4.01,
+        "revenuePlan": 4.35,
+        "ebitdaActual": 0.69,
+        "ebitdaPlan": 0.9
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 4.01,
+        "revenuePlan": 4.52,
+        "ebitdaActual": 0.67,
+        "ebitdaPlan": 0.94
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 3.83,
+        "revenuePlan": 4.62,
+        "ebitdaActual": 0.63,
+        "ebitdaPlan": 0.96
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2024-10-22",
+      "targetMOIC": 2.6
+    }
+  },
+  {
+    "id": "driftwood-home",
+    "name": "Driftwood Home",
+    "sector": "Consumer",
+    "investmentDate": "2022-10-10",
+    "investedCapital": 54.1,
+    "currentValuation": 125.3,
+    "valuationPlan": 112.9,
+    "ownershipPct": 0.78,
+    "revenueLTM": 63.05,
+    "ebitdaLTM": 9.88,
+    "revenuePlanLTM": 60.98,
+    "ebitdaPlanLTM": 9.17,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 13.5,
+        "revenuePlan": 13.55,
+        "ebitdaActual": 2.07,
+        "ebitdaPlan": 2.01
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 14.19,
+        "revenuePlan": 13.95,
+        "ebitdaActual": 2.09,
+        "ebitdaPlan": 2.07
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 14.71,
+        "revenuePlan": 14.33,
+        "ebitdaActual": 2.22,
+        "ebitdaPlan": 2.14
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 15.11,
+        "revenuePlan": 14.51,
+        "ebitdaActual": 2.27,
+        "ebitdaPlan": 2.17
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 15.1,
+        "revenuePlan": 14.68,
+        "ebitdaActual": 2.3,
+        "ebitdaPlan": 2.2
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 15.45,
+        "revenuePlan": 15.09,
+        "ebitdaActual": 2.46,
+        "ebitdaPlan": 2.27
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 16.15,
+        "revenuePlan": 15.5,
+        "ebitdaActual": 2.52,
+        "ebitdaPlan": 2.33
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 16.35,
+        "revenuePlan": 15.71,
+        "ebitdaActual": 2.6,
+        "ebitdaPlan": 2.37
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2027-10-11",
+      "targetMOIC": 2.4
+    }
+  },
+  {
+    "id": "fable-pet-supply",
+    "name": "Fable Pet Supply",
+    "sector": "Consumer",
+    "investmentDate": "2021-12-15",
+    "investedCapital": 39.6,
+    "currentValuation": 90.1,
+    "valuationPlan": 112.4,
+    "ownershipPct": 0.83,
+    "revenueLTM": 53.09,
+    "ebitdaLTM": 4.99,
+    "revenuePlanLTM": 55.64,
+    "ebitdaPlanLTM": 5.62,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 12.38,
+        "revenuePlan": 12.54,
+        "ebitdaActual": 1.21,
+        "ebitdaPlan": 1.26
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 12.44,
+        "revenuePlan": 12.74,
+        "ebitdaActual": 1.23,
+        "ebitdaPlan": 1.28
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 12.54,
+        "revenuePlan": 12.9,
+        "ebitdaActual": 1.22,
+        "ebitdaPlan": 1.3
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 12.7,
+        "revenuePlan": 13.25,
+        "ebitdaActual": 1.21,
+        "ebitdaPlan": 1.33
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 12.91,
+        "revenuePlan": 13.36,
+        "ebitdaActual": 1.22,
+        "ebitdaPlan": 1.35
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 13.29,
+        "revenuePlan": 13.85,
+        "ebitdaActual": 1.24,
+        "ebitdaPlan": 1.4
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 13.19,
+        "revenuePlan": 14.06,
+        "ebitdaActual": 1.28,
+        "ebitdaPlan": 1.42
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 13.7,
+        "revenuePlan": 14.37,
+        "ebitdaActual": 1.25,
+        "ebitdaPlan": 1.45
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2027-05-13",
+      "targetMOIC": 3.1
+    }
+  },
+  {
+    "id": "fairharbor-insurance-services",
+    "name": "Fairharbor Insurance Services",
+    "sector": "Financial Services",
+    "investmentDate": "2020-07-04",
+    "investedCapital": 22.2,
+    "currentValuation": 54.4,
+    "valuationPlan": 55.5,
+    "ownershipPct": 0.7,
+    "revenueLTM": 17.82,
+    "ebitdaLTM": 4.52,
+    "revenuePlanLTM": 17.97,
+    "ebitdaPlanLTM": 4.63,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 3.66,
+        "revenuePlan": 3.66,
+        "ebitdaActual": 0.89,
+        "ebitdaPlan": 0.89
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 3.83,
+        "revenuePlan": 3.81,
+        "ebitdaActual": 0.91,
+        "ebitdaPlan": 0.93
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 3.87,
+        "revenuePlan": 3.93,
+        "ebitdaActual": 0.97,
+        "ebitdaPlan": 0.97
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 4.09,
+        "revenuePlan": 4.07,
+        "ebitdaActual": 1,
+        "ebitdaPlan": 1.02
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 4.18,
+        "revenuePlan": 4.25,
+        "ebitdaActual": 1.07,
+        "ebitdaPlan": 1.08
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 4.35,
+        "revenuePlan": 4.4,
+        "ebitdaActual": 1.12,
+        "ebitdaPlan": 1.13
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 4.54,
+        "revenuePlan": 4.58,
+        "ebitdaActual": 1.15,
+        "ebitdaPlan": 1.18
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 4.75,
+        "revenuePlan": 4.74,
+        "ebitdaActual": 1.18,
+        "ebitdaPlan": 1.24
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2026-07-20",
+      "targetMOIC": 2.5
+    }
+  },
+  {
+    "id": "granite-peak-packaging",
+    "name": "Granite Peak Packaging",
+    "sector": "Industrials",
+    "investmentDate": "2022-08-11",
+    "investedCapital": 77.6,
+    "currentValuation": 146.7,
+    "valuationPlan": 145,
+    "ownershipPct": 0.37,
+    "revenueLTM": 149.24,
+    "ebitdaLTM": 20.99,
+    "revenuePlanLTM": 150.1,
+    "ebitdaPlanLTM": 21.35,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 35.07,
+        "revenuePlan": 35.58,
+        "ebitdaActual": 4.89,
+        "ebitdaPlan": 5.01
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 36.12,
+        "revenuePlan": 36.04,
+        "ebitdaActual": 5.17,
+        "ebitdaPlan": 5.08
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 35.75,
+        "revenuePlan": 36.4,
+        "ebitdaActual": 5.02,
+        "ebitdaPlan": 5.14
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 36.56,
+        "revenuePlan": 36.58,
+        "ebitdaActual": 5.19,
+        "ebitdaPlan": 5.18
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 37.22,
+        "revenuePlan": 37.34,
+        "ebitdaActual": 5.19,
+        "ebitdaPlan": 5.3
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 37.21,
+        "revenuePlan": 37.09,
+        "ebitdaActual": 5.22,
+        "ebitdaPlan": 5.27
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 37.42,
+        "revenuePlan": 37.52,
+        "ebitdaActual": 5.25,
+        "ebitdaPlan": 5.34
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 37.39,
+        "revenuePlan": 38.15,
+        "ebitdaActual": 5.33,
+        "ebitdaPlan": 5.44
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2028-07-30",
+      "targetMOIC": 2.3
+    }
   },
   {
     "id": "harbor-point-healthcare",
     "name": "Harbor Point Healthcare",
     "sector": "Healthcare Services",
-    "investmentDate": "2022-08-01",
-    "investedCapital": 60,
-    "currentValuation": 48,
-    "valuationPlan": 96,
-    "ownershipPct": 0.55,
-    "exitPlan": {
-      "targetDate": "2028-03-31",
-      "targetMOIC": 2.2
-    },
-    "revenueLTM": 49.8,
-    "ebitdaLTM": 6.8,
-    "revenuePlanLTM": 59.6,
-    "ebitdaPlanLTM": 12.8,
+    "investmentDate": "2020-11-25",
+    "investedCapital": 49.1,
+    "currentValuation": 118.6,
+    "valuationPlan": 145,
+    "ownershipPct": 0.59,
+    "revenueLTM": 69.49,
+    "ebitdaLTM": 11.28,
+    "revenuePlanLTM": 73.62,
+    "ebitdaPlanLTM": 12.97,
     "quarterlyFinancials": [
       {
         "quarter": "2024-Q4",
-        "revenueActual": 11.8,
-        "revenuePlan": 12,
-        "ebitdaActual": 2.3,
-        "ebitdaPlan": 2.4
+        "revenueActual": 15.52,
+        "revenuePlan": 15.57,
+        "ebitdaActual": 2.71,
+        "ebitdaPlan": 2.72
       },
       {
         "quarter": "2025-Q1",
-        "revenueActual": 12.1,
-        "revenuePlan": 12.5,
-        "ebitdaActual": 2.2,
-        "ebitdaPlan": 2.5
-      },
-      {
-        "quarter": "2025-Q2",
-        "revenueActual": 12.2,
-        "revenuePlan": 13,
-        "ebitdaActual": 2.1,
-        "ebitdaPlan": 2.7
-      },
-      {
-        "quarter": "2025-Q3",
-        "revenueActual": 12.4,
-        "revenuePlan": 13.5,
-        "ebitdaActual": 2,
+        "revenueActual": 15.69,
+        "revenuePlan": 15.99,
+        "ebitdaActual": 2.71,
         "ebitdaPlan": 2.8
       },
       {
+        "quarter": "2025-Q2",
+        "revenueActual": 15.94,
+        "revenuePlan": 16.36,
+        "ebitdaActual": 2.72,
+        "ebitdaPlan": 2.87
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 16.35,
+        "revenuePlan": 16.98,
+        "ebitdaActual": 2.83,
+        "ebitdaPlan": 2.98
+      },
+      {
         "quarter": "2025-Q4",
-        "revenueActual": 12.3,
-        "revenuePlan": 14,
-        "ebitdaActual": 1.9,
-        "ebitdaPlan": 3
+        "revenueActual": 16.76,
+        "revenuePlan": 17.53,
+        "ebitdaActual": 2.73,
+        "ebitdaPlan": 3.08
       },
       {
         "quarter": "2026-Q1",
-        "revenueActual": 12.6,
-        "revenuePlan": 14.6,
-        "ebitdaActual": 1.8,
-        "ebitdaPlan": 3.1
+        "revenueActual": 17.15,
+        "revenuePlan": 18.21,
+        "ebitdaActual": 2.82,
+        "ebitdaPlan": 3.21
       },
       {
         "quarter": "2026-Q2",
-        "revenueActual": 12.4,
-        "revenuePlan": 15.2,
-        "ebitdaActual": 1.6,
-        "ebitdaPlan": 3.3
+        "revenueActual": 17.67,
+        "revenuePlan": 18.61,
+        "ebitdaActual": 2.84,
+        "ebitdaPlan": 3.28
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 17.91,
+        "revenuePlan": 19.27,
+        "ebitdaActual": 2.89,
+        "ebitdaPlan": 3.4
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2026-11-15",
+      "targetMOIC": 3
+    }
+  },
+  {
+    "id": "ironbridge-fabrication",
+    "name": "Ironbridge Fabrication",
+    "sector": "Industrials",
+    "investmentDate": "2019-12-24",
+    "investedCapital": 22.2,
+    "currentValuation": 60.3,
+    "valuationPlan": 48.8,
+    "ownershipPct": 0.8,
+    "revenueLTM": 21.33,
+    "ebitdaLTM": 3.33,
+    "revenuePlanLTM": 20.46,
+    "ebitdaPlanLTM": 2.97,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 4.82,
+        "revenuePlan": 4.75,
+        "ebitdaActual": 0.67,
+        "ebitdaPlan": 0.65
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 4.85,
+        "revenuePlan": 4.86,
+        "ebitdaActual": 0.67,
+        "ebitdaPlan": 0.67
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 5.04,
+        "revenuePlan": 4.94,
+        "ebitdaActual": 0.72,
+        "ebitdaPlan": 0.69
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 5.08,
+        "revenuePlan": 4.96,
+        "ebitdaActual": 0.73,
+        "ebitdaPlan": 0.7
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 5.18,
+        "revenuePlan": 4.98,
+        "ebitdaActual": 0.75,
+        "ebitdaPlan": 0.71
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 5.31,
+        "revenuePlan": 5.11,
+        "ebitdaActual": 0.83,
+        "ebitdaPlan": 0.74
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 5.27,
+        "revenuePlan": 5.12,
+        "ebitdaActual": 0.86,
+        "ebitdaPlan": 0.75
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 5.57,
+        "revenuePlan": 5.25,
+        "ebitdaActual": 0.89,
+        "ebitdaPlan": 0.77
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2026-05-16",
+      "targetMOIC": 2.2
+    }
+  },
+  {
+    "id": "lumen-beauty-co",
+    "name": "Lumen Beauty Co.",
+    "sector": "Consumer",
+    "investmentDate": "2021-11-09",
+    "investedCapital": 52.3,
+    "currentValuation": 124.5,
+    "valuationPlan": 151.2,
+    "ownershipPct": 0.47,
+    "revenueLTM": 85.06,
+    "ebitdaLTM": 11.61,
+    "revenuePlanLTM": 88.71,
+    "ebitdaPlanLTM": 12.75,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 19.72,
+        "revenuePlan": 20.15,
+        "ebitdaActual": 2.74,
+        "ebitdaPlan": 2.76
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 20.21,
+        "revenuePlan": 20.43,
+        "ebitdaActual": 2.78,
+        "ebitdaPlan": 2.82
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 20.18,
+        "revenuePlan": 21,
+        "ebitdaActual": 2.76,
+        "ebitdaPlan": 2.93
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 20.7,
+        "revenuePlan": 21.45,
+        "ebitdaActual": 2.89,
+        "ebitdaPlan": 3.02
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 21.1,
+        "revenuePlan": 21.71,
+        "ebitdaActual": 2.88,
+        "ebitdaPlan": 3.08
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 20.55,
+        "revenuePlan": 21.76,
+        "ebitdaActual": 2.79,
+        "ebitdaPlan": 3.11
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 21.56,
+        "revenuePlan": 22.45,
+        "ebitdaActual": 2.95,
+        "ebitdaPlan": 3.24
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 21.85,
+        "revenuePlan": 22.79,
+        "ebitdaActual": 2.99,
+        "ebitdaPlan": 3.32
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2027-03-27",
+      "targetMOIC": 3.1
+    }
+  },
+  {
+    "id": "northstar-staffing-group",
+    "name": "Northstar Staffing Group",
+    "sector": "Business Services",
+    "investmentDate": "2023-03-27",
+    "investedCapital": 59.3,
+    "currentValuation": 113.4,
+    "valuationPlan": 123.4,
+    "ownershipPct": 0.37,
+    "revenueLTM": 101.66,
+    "ebitdaLTM": 18.03,
+    "revenuePlanLTM": 102.73,
+    "ebitdaPlanLTM": 18.54,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 22.48,
+        "revenuePlan": 22.27,
+        "ebitdaActual": 3.86,
+        "ebitdaPlan": 3.96
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 23.42,
+        "revenuePlan": 23.18,
+        "ebitdaActual": 4.13,
+        "ebitdaPlan": 4.13
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 23.32,
+        "revenuePlan": 23.61,
+        "ebitdaActual": 4.29,
+        "ebitdaPlan": 4.22
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 24.11,
+        "revenuePlan": 24.18,
+        "ebitdaActual": 4.33,
+        "ebitdaPlan": 4.33
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 24.29,
+        "revenuePlan": 24.66,
+        "ebitdaActual": 4.42,
+        "ebitdaPlan": 4.43
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 25.14,
+        "revenuePlan": 25.27,
+        "ebitdaActual": 4.53,
+        "ebitdaPlan": 4.55
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 26.14,
+        "revenuePlan": 26.16,
+        "ebitdaActual": 4.47,
+        "ebitdaPlan": 4.73
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 26.09,
+        "revenuePlan": 26.64,
+        "ebitdaActual": 4.61,
+        "ebitdaPlan": 4.83
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2029-02-05",
+      "targetMOIC": 2.9
+    }
+  },
+  {
+    "id": "northwind-logistics-software",
+    "name": "Northwind Logistics Software",
+    "sector": "Software",
+    "investmentDate": "2023-04-22",
+    "investedCapital": 23.6,
+    "currentValuation": 45.1,
+    "valuationPlan": 46.6,
+    "ownershipPct": 0.51,
+    "revenueLTM": 17.62,
+    "ebitdaLTM": 5.03,
+    "revenuePlanLTM": 17.67,
+    "ebitdaPlanLTM": 5.05,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 3.64,
+        "revenuePlan": 3.66,
+        "ebitdaActual": 0.97,
+        "ebitdaPlan": 0.99
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 3.8,
+        "revenuePlan": 3.81,
+        "ebitdaActual": 1.06,
+        "ebitdaPlan": 1.04
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 3.93,
+        "revenuePlan": 3.95,
+        "ebitdaActual": 1.1,
+        "ebitdaPlan": 1.09
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 4.07,
+        "revenuePlan": 4.05,
+        "ebitdaActual": 1.13,
+        "ebitdaPlan": 1.13
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 4.15,
+        "revenuePlan": 4.16,
+        "ebitdaActual": 1.19,
+        "ebitdaPlan": 1.17
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 4.3,
+        "revenuePlan": 4.36,
+        "ebitdaActual": 1.24,
+        "ebitdaPlan": 1.24
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 4.5,
+        "revenuePlan": 4.54,
+        "ebitdaActual": 1.29,
+        "ebitdaPlan": 1.3
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 4.67,
+        "revenuePlan": 4.61,
+        "ebitdaActual": 1.31,
+        "ebitdaPlan": 1.34
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2028-05-28",
+      "targetMOIC": 2.5
+    }
+  },
+  {
+    "id": "orchard-lane-foods",
+    "name": "Orchard Lane Foods",
+    "sector": "Consumer",
+    "investmentDate": "2023-05-13",
+    "investedCapital": 46.1,
+    "currentValuation": 88,
+    "valuationPlan": 86.2,
+    "ownershipPct": 0.88,
+    "revenueLTM": 63.17,
+    "ebitdaLTM": 6.67,
+    "revenuePlanLTM": 63.21,
+    "ebitdaPlanLTM": 6.69,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 14.16,
+        "revenuePlan": 14.14,
+        "ebitdaActual": 1.43,
+        "ebitdaPlan": 1.42
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 14.37,
+        "revenuePlan": 14.52,
+        "ebitdaActual": 1.44,
+        "ebitdaPlan": 1.47
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 14.79,
+        "revenuePlan": 14.66,
+        "ebitdaActual": 1.5,
+        "ebitdaPlan": 1.5
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 15.21,
+        "revenuePlan": 15.12,
+        "ebitdaActual": 1.55,
+        "ebitdaPlan": 1.56
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 15.29,
+        "revenuePlan": 15.23,
+        "ebitdaActual": 1.58,
+        "ebitdaPlan": 1.59
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 15.5,
+        "revenuePlan": 15.64,
+        "ebitdaActual": 1.63,
+        "ebitdaPlan": 1.65
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 15.93,
+        "revenuePlan": 15.9,
+        "ebitdaActual": 1.71,
+        "ebitdaPlan": 1.69
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 16.45,
+        "revenuePlan": 16.44,
+        "ebitdaActual": 1.75,
+        "ebitdaPlan": 1.76
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2029-07-30",
+      "targetMOIC": 2.7
+    }
+  },
+  {
+    "id": "pinecrest-behavioral-health",
+    "name": "Pinecrest Behavioral Health",
+    "sector": "Healthcare Services",
+    "investmentDate": "2023-03-30",
+    "investedCapital": 28.9,
+    "currentValuation": 58,
+    "valuationPlan": 57.9,
+    "ownershipPct": 0.57,
+    "revenueLTM": 37.34,
+    "ebitdaLTM": 5.73,
+    "revenuePlanLTM": 37.55,
+    "ebitdaPlanLTM": 5.81,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 8.06,
+        "revenuePlan": 8.16,
+        "ebitdaActual": 1.21,
+        "ebitdaPlan": 1.22
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 8.25,
+        "revenuePlan": 8.23,
+        "ebitdaActual": 1.24,
+        "ebitdaPlan": 1.24
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 8.54,
+        "revenuePlan": 8.55,
+        "ebitdaActual": 1.28,
+        "ebitdaPlan": 1.29
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 8.81,
+        "revenuePlan": 8.77,
+        "ebitdaActual": 1.33,
+        "ebitdaPlan": 1.33
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 9.07,
+        "revenuePlan": 9.01,
+        "ebitdaActual": 1.35,
+        "ebitdaPlan": 1.38
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 9.22,
+        "revenuePlan": 9.32,
+        "ebitdaActual": 1.44,
+        "ebitdaPlan": 1.44
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 9.53,
+        "revenuePlan": 9.56,
+        "ebitdaActual": 1.44,
+        "ebitdaPlan": 1.48
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 9.52,
+        "revenuePlan": 9.66,
+        "ebitdaActual": 1.5,
+        "ebitdaPlan": 1.51
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2028-08-06",
+      "targetMOIC": 2.6
+    }
+  },
+  {
+    "id": "redline-coatings",
+    "name": "Redline Coatings",
+    "sector": "Industrials",
+    "investmentDate": "2020-06-11",
+    "investedCapital": 52.4,
+    "currentValuation": 117,
+    "valuationPlan": 120.5,
+    "ownershipPct": 0.5,
+    "revenueLTM": 68.38,
+    "ebitdaLTM": 11.78,
+    "revenuePlanLTM": 68.81,
+    "ebitdaPlanLTM": 11.91,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 15.54,
+        "revenuePlan": 15.71,
+        "ebitdaActual": 2.66,
+        "ebitdaPlan": 2.67
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 16.11,
+        "revenuePlan": 15.97,
+        "ebitdaActual": 2.7,
+        "ebitdaPlan": 2.73
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 16.31,
+        "revenuePlan": 16.31,
+        "ebitdaActual": 2.84,
+        "ebitdaPlan": 2.79
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 16.46,
+        "revenuePlan": 16.57,
+        "ebitdaActual": 2.79,
+        "ebitdaPlan": 2.85
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 16.58,
+        "revenuePlan": 16.81,
+        "ebitdaActual": 2.88,
+        "ebitdaPlan": 2.9
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 16.93,
+        "revenuePlan": 17.15,
+        "ebitdaActual": 2.87,
+        "ebitdaPlan": 2.96
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 17.4,
+        "revenuePlan": 17.29,
+        "ebitdaActual": 2.97,
+        "ebitdaPlan": 3
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 17.47,
+        "revenuePlan": 17.56,
+        "ebitdaActual": 3.06,
+        "ebitdaPlan": 3.05
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2026-03-13",
+      "targetMOIC": 2.3
+    }
+  },
+  {
+    "id": "silverleaf-title-group",
+    "name": "Silverleaf Title Group",
+    "sector": "Financial Services",
+    "investmentDate": "2021-07-20",
+    "investedCapital": 31,
+    "currentValuation": 80.9,
+    "valuationPlan": 83.7,
+    "ownershipPct": 0.76,
+    "revenueLTM": 23.54,
+    "ebitdaLTM": 4.79,
+    "revenuePlanLTM": 23.75,
+    "ebitdaPlanLTM": 4.92,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 4.79,
+        "revenuePlan": 4.87,
+        "ebitdaActual": 0.97,
+        "ebitdaPlan": 1
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 4.91,
+        "revenuePlan": 4.99,
+        "ebitdaActual": 1,
+        "ebitdaPlan": 1.02
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 5.1,
+        "revenuePlan": 5.18,
+        "ebitdaActual": 1.04,
+        "ebitdaPlan": 1.06
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 5.37,
+        "revenuePlan": 5.36,
+        "ebitdaActual": 1.06,
+        "ebitdaPlan": 1.1
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 5.63,
+        "revenuePlan": 5.65,
+        "ebitdaActual": 1.13,
+        "ebitdaPlan": 1.17
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 5.68,
+        "revenuePlan": 5.79,
+        "ebitdaActual": 1.19,
+        "ebitdaPlan": 1.2
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 5.94,
+        "revenuePlan": 6,
+        "ebitdaActual": 1.21,
+        "ebitdaPlan": 1.24
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 6.29,
+        "revenuePlan": 6.31,
+        "ebitdaActual": 1.26,
+        "ebitdaPlan": 1.31
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2026-07-27",
+      "targetMOIC": 2.7
+    }
+  },
+  {
+    "id": "summit-ridge-dental-partners",
+    "name": "Summit Ridge Dental Partners",
+    "sector": "Healthcare Services",
+    "investmentDate": "2021-06-04",
+    "investedCapital": 79.3,
+    "currentValuation": 73.8,
+    "valuationPlan": 177.8,
+    "ownershipPct": 0.81,
+    "revenueLTM": 87.29,
+    "ebitdaLTM": 7.62,
+    "revenuePlanLTM": 102.33,
+    "ebitdaPlanLTM": 13.11,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 21.67,
+        "revenuePlan": 21.84,
+        "ebitdaActual": 2.66,
+        "ebitdaPlan": 2.64
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 22.76,
+        "revenuePlan": 22.71,
+        "ebitdaActual": 2.75,
+        "ebitdaPlan": 2.77
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 22.13,
+        "revenuePlan": 23.04,
+        "ebitdaActual": 2.75,
+        "ebitdaPlan": 2.84
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 22.78,
+        "revenuePlan": 23.94,
+        "ebitdaActual": 2.67,
+        "ebitdaPlan": 2.99
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 22.8,
+        "revenuePlan": 24.71,
+        "ebitdaActual": 2.19,
+        "ebitdaPlan": 3.12
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 21.86,
+        "revenuePlan": 24.99,
+        "ebitdaActual": 2,
+        "ebitdaPlan": 3.18
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 21.99,
+        "revenuePlan": 26.16,
+        "ebitdaActual": 1.85,
+        "ebitdaPlan": 3.37
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 20.64,
+        "revenuePlan": 26.47,
+        "ebitdaActual": 1.58,
+        "ebitdaPlan": 3.44
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2027-09-29",
+      "targetMOIC": 2.5
+    }
+  },
+  {
+    "id": "tandem-payroll-solutions",
+    "name": "Tandem Payroll Solutions",
+    "sector": "Business Services",
+    "investmentDate": "2019-01-26",
+    "investedCapital": 66.3,
+    "currentValuation": 263.5,
+    "valuationPlan": 165.8,
+    "ownershipPct": 0.72,
+    "revenueLTM": 110.42,
+    "ebitdaLTM": 21.37,
+    "revenuePlanLTM": 99.13,
+    "ebitdaPlanLTM": 15.58,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 22.2,
+        "revenuePlan": 21.78,
+        "ebitdaActual": 3.45,
+        "ebitdaPlan": 3.31
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 22.88,
+        "revenuePlan": 22.1,
+        "ebitdaActual": 3.53,
+        "ebitdaPlan": 3.38
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 23.13,
+        "revenuePlan": 22.6,
+        "ebitdaActual": 3.81,
+        "ebitdaPlan": 3.47
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 24.62,
+        "revenuePlan": 23.2,
+        "ebitdaActual": 4,
+        "ebitdaPlan": 3.59
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 25.51,
+        "revenuePlan": 23.82,
+        "ebitdaActual": 4.72,
+        "ebitdaPlan": 3.71
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 26.7,
+        "revenuePlan": 24.52,
+        "ebitdaActual": 5.07,
+        "ebitdaPlan": 3.84
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 28.24,
+        "revenuePlan": 25.12,
+        "ebitdaActual": 5.65,
+        "ebitdaPlan": 3.96
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 29.97,
+        "revenuePlan": 25.67,
+        "ebitdaActual": 5.93,
+        "ebitdaPlan": 4.07
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2024-06-01",
+      "targetMOIC": 2.5
+    }
+  },
+  {
+    "id": "tessellate-data",
+    "name": "Tessellate Data",
+    "sector": "Software",
+    "investmentDate": "2020-10-06",
+    "investedCapital": 71.5,
+    "currentValuation": 169.8,
+    "valuationPlan": 178.8,
+    "ownershipPct": 0.83,
+    "revenueLTM": 46.34,
+    "ebitdaLTM": 13.06,
+    "revenuePlanLTM": 47.32,
+    "ebitdaPlanLTM": 13.44,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 9.12,
+        "revenuePlan": 9.22,
+        "ebitdaActual": 2.5,
+        "ebitdaPlan": 2.49
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 9.61,
+        "revenuePlan": 9.68,
+        "ebitdaActual": 2.57,
+        "ebitdaPlan": 2.64
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 9.93,
+        "revenuePlan": 9.97,
+        "ebitdaActual": 2.73,
+        "ebitdaPlan": 2.74
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 10.57,
+        "revenuePlan": 10.54,
+        "ebitdaActual": 2.87,
+        "ebitdaPlan": 2.92
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 10.65,
+        "revenuePlan": 10.93,
+        "ebitdaActual": 2.98,
+        "ebitdaPlan": 3.06
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 11.35,
+        "revenuePlan": 11.61,
+        "ebitdaActual": 3.27,
+        "ebitdaPlan": 3.28
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 11.84,
+        "revenuePlan": 12.09,
+        "ebitdaActual": 3.31,
+        "ebitdaPlan": 3.45
       },
       {
         "quarter": "2026-Q3",
         "revenueActual": 12.5,
-        "revenuePlan": 15.8,
-        "ebitdaActual": 1.5,
-        "ebitdaPlan": 3.4
+        "revenuePlan": 12.69,
+        "ebitdaActual": 3.5,
+        "ebitdaPlan": 3.65
       }
-    ]
+    ],
+    "exitPlan": {
+      "targetDate": "2026-03-11",
+      "targetMOIC": 2.5
+    }
+  },
+  {
+    "id": "vantage-field-systems",
+    "name": "Vantage Field Systems",
+    "sector": "Software",
+    "investmentDate": "2020-10-10",
+    "investedCapital": 45.5,
+    "currentValuation": 120.3,
+    "valuationPlan": 122.9,
+    "ownershipPct": 0.57,
+    "revenueLTM": 36.08,
+    "ebitdaLTM": 11.15,
+    "revenuePlanLTM": 35.88,
+    "ebitdaPlanLTM": 10.96,
+    "quarterlyFinancials": [
+      {
+        "quarter": "2024-Q4",
+        "revenueActual": 7.34,
+        "revenuePlan": 7.33,
+        "ebitdaActual": 2.18,
+        "ebitdaPlan": 2.23
+      },
+      {
+        "quarter": "2025-Q1",
+        "revenueActual": 7.64,
+        "revenuePlan": 7.63,
+        "ebitdaActual": 2.32,
+        "ebitdaPlan": 2.32
+      },
+      {
+        "quarter": "2025-Q2",
+        "revenueActual": 7.83,
+        "revenuePlan": 7.88,
+        "ebitdaActual": 2.42,
+        "ebitdaPlan": 2.4
+      },
+      {
+        "quarter": "2025-Q3",
+        "revenueActual": 8.24,
+        "revenuePlan": 8.25,
+        "ebitdaActual": 2.6,
+        "ebitdaPlan": 2.52
+      },
+      {
+        "quarter": "2025-Q4",
+        "revenueActual": 8.54,
+        "revenuePlan": 8.44,
+        "ebitdaActual": 2.66,
+        "ebitdaPlan": 2.58
+      },
+      {
+        "quarter": "2026-Q1",
+        "revenueActual": 8.78,
+        "revenuePlan": 8.79,
+        "ebitdaActual": 2.76,
+        "ebitdaPlan": 2.68
+      },
+      {
+        "quarter": "2026-Q2",
+        "revenueActual": 9.35,
+        "revenuePlan": 9.24,
+        "ebitdaActual": 2.8,
+        "ebitdaPlan": 2.82
+      },
+      {
+        "quarter": "2026-Q3",
+        "revenueActual": 9.41,
+        "revenuePlan": 9.41,
+        "ebitdaActual": 2.93,
+        "ebitdaPlan": 2.88
+      }
+    ],
+    "exitPlan": {
+      "targetDate": "2025-06-25",
+      "targetMOIC": 2.7
+    }
   }
 ]

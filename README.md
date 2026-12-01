@@ -11,6 +11,10 @@ npm install
 npm run dev          # http://localhost:3000
 ```
 
+## Data
+
+`npm run generate` uses a fixed seed, so output is reproducible. It targets 15 on track / 6 behind / 4 ahead, with 3 planted dramatic misses (<80% EBITDA attainment) and 2 planted big beats (>120%), recorded in `data/answer-key.json`. A unit test fails if the committed JSON differs from regenerated output.
+
 ## Checks
 
 ```bash
@@ -34,7 +38,8 @@ npm run test:e2e        # cumulative demo script against `next start` (run build
 | `lib/format.ts` | Currency / % / MOIC formatting |
 | `lib/status-style.ts` | Status labels and colors shared by badges, cards and charts |
 | `lib/validate.ts` | Runtime contract check used by tests |
-| `data/portfolio.json` | Dashboard data (placeholder copy of the sample until the generator lands) |
+| `scripts/generate-portfolio.ts` | Seeded generator: `npm run generate [-- --seed N]` rewrites `portfolio.json` and `answer-key.json` |
+| `data/portfolio.json` | Generated dashboard data: 25 companies, 6 sectors, 8 quarters (2024-Q4 → 2026-Q3) |
 | `data/portfolio.sample.json` | 2 hand-written companies |
 | `data/answer-key.json` | Planted misses/beats and expected status counts; E2E evals assert against it |
 | `components/` | `FundSummary`, `ChartsRow`, `PortfolioTable` are placeholders filled by later tickets |
