@@ -1,7 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import { STATUS_ORDER, STATUS_STYLE } from "@/lib/status-style";
-import { EMPTY_FILTERS, isFiltered, toggle, type Filters } from "@/lib/filters";
+import { EMPTY_FILTERS, filtersToQuery, isFiltered, toggle, type Filters } from "@/lib/filters";
 
 function Chip({ active, onClick, children, color }: { active: boolean; onClick?: () => void; children: React.ReactNode; color?: string }) {
   return (
@@ -61,6 +62,12 @@ export function FilterBar({
               Clear filters
             </button>
           )}
+          <Link
+            href={filtersToQuery(filters) ? `/report?${filtersToQuery(filters)}` : "/report"}
+            className="rounded-lg bg-slate-900 px-3 py-1.5 text-xs font-medium text-white hover:bg-slate-700"
+          >
+            Generate report
+          </Link>
         </div>
       </div>
       <div className="flex flex-wrap gap-1.5" role="group" aria-label="Sector filter">
