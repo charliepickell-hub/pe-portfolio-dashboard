@@ -1,6 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 import answerKey from "../data/answer-key.json";
 import portfolio from "../data/portfolio.json";
+import { companyStatus } from "../lib/metrics";
 
 /**
  * Cumulative demo script. Each ticket adds its step; main must always pass.
@@ -124,5 +125,42 @@ test.describe("demo", () => {
     await page.goto("/company/does-not-exist");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Company not found");
     await expect(page.locator('meta[name="robots"][content*="noindex"]')).toHaveCount(1);
+  });
+
+  test("step 6: filter to a sector + behind, share the URL, then clear", async ({ page }) => {
+    const errors = trackErrors(page);
+    await page.goto("/");
+    const miss = portfolio.find((c) => c.id === answerKey.plantedMisses[0])!;
+    const expected = portfolio.filter((c) => c.sector === miss.sector && companyStatus(c) === "behind");
+    const rows = page.locator("[data-testid=portfolio-table] tbody tr");
+
+    await page.getByRole("group", { name: "Sector filter" }).getByRole("button", { name: miss.sector }).click();
+    await page.getByRole("group", { name: "Status filter" }).getByRole("button", { name: "Behind" }).click();
+    await expect(rows).toHaveCount(expected.length);
+    await expect(page.locator(`tr[data-company-id="${miss.id}"]`)).toBeVisible();
+    await expect(page.getByTestId("filter-count")).toHaveText(`Showing ${expected.length} of ${portfolio.length}`);
+    await expect(page.getByTestId("status-counts")).toHaveText(`0 on track / ${expected.length} behind / 0 ahead`);
+    await expect(page).toHaveURL(/sector=.*status=behind/);
+
+    // The URL is shareable: reloading keeps the filtered view.
+    await page.reload();
+    await expect(rows).toHaveCount(expected.length);
+
+    await page.getByRole("button", { name: "Clear filters" }).click();
+    await expect(rows).toHaveCount(portfolio.length);
+
+    await page.getByRole("searchbox", { name: "Search companies" }).fill(miss.name.toLowerCase());
+    await expect(rows).toHaveCount(1);
+
+    // Real keystrokes at typing speed must not drop characters.
+    const search = page.getByRole("searchbox", { name: "Search companies" });
+    await search.fill("");
+    await search.pressSequentially(miss.name.toUpperCase(), { delay: 40 });
+    await expect(search).toHaveValue(miss.name.toUpperCase());
+    await expect(rows).toHaveCount(1);
+
+    await page.goto("/");
+    await expect(page.getByTestId("movers-negative").locator("[data-mover-id]").first()).toBeVisible();
+    expect(errors).toEqual([]);
   });
 });
